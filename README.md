@@ -1,8 +1,6 @@
 # Natural-language SQL through Data Connect Hub
 
-**Note:** Data Connect Hub is available in Developer Preview in Red Hat OpenShift AI 3.6
-
-Ask a question, generate SQL with an OpenAI-compatible model, and query your database through **Data Connect Hub (DCH)**. **LangGraph** coordinates table discovery, schema inspection, SQL generation, validation, database planning, execution, and one optional correction.
+Ask a question, generate SQL with an OpenAI-compatible model, and query your database through Red Hat OpenShift AI 3.6 **Data Connect Hub (DCH)**. **LangGraph** coordinates table discovery, schema inspection, SQL generation, validation, database planning, execution, and one optional correction.
 
 Schema discovery and query execution go through the DCH Python SDK. The model receives the selected schema and business descriptions. Results are printed locally with the SQL that produced them. Demo data is seeded separately, directly in PostgreSQL.
 
